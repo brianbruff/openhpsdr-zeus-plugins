@@ -1,3 +1,7 @@
+I'm no longer involved in this project as June 2026
+this verrsion is archived.
+
+
 # Openhpsdr-Zeus plugin registry
 
 This repository hosts the canonical plugin registry consumed by every
